@@ -1,6 +1,14 @@
 (test
  (name main)
+ (modules (:standard \ capture))
  (libraries tezt-bam bam-ppx)
  (preprocess
   (pps bam_ppx))
+ (package tezt-bam))
+
+(test
+ (name capture)
+ (action (run %{test} --job-count 1))
+ (modules capture)
+ (libraries tezt-bam)
  (package tezt-bam))
