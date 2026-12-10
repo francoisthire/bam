@@ -36,6 +36,7 @@ jobs:
         run: |
           eval $(opam env)
           dune exec test/main.exe -- --keep-going
+          dune exec test/capture.exe -- --job-count 1
       - name: Build documentation
         run: |
           eval $(opam env)

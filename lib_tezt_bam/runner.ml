@@ -221,8 +221,8 @@ let run ~aggressive ~expected_sampling_ratio ~minimum_number_of_samples
       Unix.dup2 ~cloexec:true dump_stdout Unix.stdout ;
       Unix.dup2 ~cloexec:true dump_stderr Unix.stderr ;
       let finally () =
-        Unix.dup2 ~cloexec:true stdout Unix.stdout ;
-        Unix.dup2 ~cloexec:true stderr Unix.stderr ;
+        Unix.dup2 ~cloexec:false stdout Unix.stdout ;
+        Unix.dup2 ~cloexec:false stderr Unix.stderr ;
         Unix.close stdout ;
         Unix.close stderr ;
         Unix.close dump_stdout ;

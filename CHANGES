@@ -1,5 +1,9 @@
 Changelog for Bam library
 
+## Unreleased
+
+- Keep stdout and stderr inheritable by subprocesses after Tezt output capture.
+
 ## v0.4
 
 - Bam-ppx is compatible with OCaml 5.3
