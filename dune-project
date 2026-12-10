@@ -43,13 +43,11 @@
   "Provides a way to automatically get generators for a given type")
  (depends
   (ocaml
-   (and
-    (>= 4.14)
-    (< 5.3)))
+   (>= 4.14))
   (dune
    (>= 3.7))
   (ppxlib
-   (>= 0.36.0))
+   (>= 0.37.0))
   (dmap
    (>= 0.5))
   (odoc :with-doc))
@@ -67,7 +65,7 @@
   (tezt
    (>= 4.0))
   bam
-  bam-ppx
+  (bam-ppx :with-test)
   (mtime
    (>= 2.0))
   (odoc :with-doc))

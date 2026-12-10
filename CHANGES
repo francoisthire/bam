@@ -1,6 +1,10 @@
 Changelog for Bam library
 
-## Unreleased
+## v0.5
+
+- Add the Std.option generator.
+
+- Support OCaml 5.4 in bam-ppx.
 
 - Keep stdout and stderr inheritable by subprocesses after Tezt output capture.
 
